@@ -8,10 +8,10 @@
 
 نظام متكامل لإدارة محلات صيانة وبيع الموبايلات: صيانة + كاشير + مخزون + تقارير + فروع
 
-![Flutter](https://img.shields.io/badge/Flutter-3.47-02569B?logo=flutter)
+![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?logo=flutter)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android-informational)
-![Tests](https://img.shields.io/badge/tests-72%20passing-success)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Tests](https://img.shields.io/badge/tests-suite%20included-informational)
+![Version](https://img.shields.io/badge/version-1.0.4-blue)
 
 </div>
 
@@ -140,3 +140,17 @@ This ecosystem affiliation identifies the project's organizational context. It d
 - [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
 - [Instagram](https://www.instagram.com/q_v94/)
 - [TikTok](https://www.tiktok.com/@m.gh.al.2006)
+
+## Project lifecycle and evidence boundaries
+
+**Owner-confirmed status: under active development.** FixTrack is being developed under a paid development arrangement, as confirmed by the project owner. This status does not mean that the product is complete or ready for general release.
+
+The package manifest currently identifies the application as version `1.0.4+14` (`source/pubspec.yaml`). The README's feature descriptions summarize implemented code areas, but individual workflows, integrations, and deployment conditions must still be validated against the current build and target environment. The presence of a screen, API route, database table, or test file is not proof that every related scenario is production-ready.
+
+The repository contains a Flutter application, local HTTP server, SQLite data layer, Firebase integration code, installer scripts, and automated tests. The load-test folder also contains dated test scripts and historical reports; those reports are repository-recorded results, not a new benchmark performed by this documentation update.
+
+## Source provenance, rights, and third-party components
+
+The Git history includes contributions under multiple author identities. The ecosystem attribution identifies the product's organizational context and the developer's role; it does not erase contributor history or establish exclusive ownership of every source file.
+
+No root-level license grant is asserted by this README. Preserve existing copyright notices, dependency licenses, Firebase-related notices, fonts, icons, and other third-party assets. Do not add a new license or remove attribution without documented authorization. Product/brand ownership, contractual development rights, and source-code copyright are separate questions and must be assessed from the relevant agreements and source history.
