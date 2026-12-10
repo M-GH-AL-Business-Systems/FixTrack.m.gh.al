@@ -125,3 +125,18 @@ Signing keys (`android/key.properties`, keystore, `license-private.key`) are int
 - **التقارير والفروع:** تقارير لصاحب المحل بتتصدر Excel أو PDF، وربط بين الفروع.
 
 كمبيوتر المحل هو السيرفر، والموبايلات بتتصل بيه على نفس الواي فاي، فالبرنامج **شغال من غير إنترنت**.
+
+## M.GH.AL Technology Ecosystem
+
+**Part of the M.GH.AL Technology Ecosystem**  
+Repository documentation and maintainer profile: **Mohammed Ghaleb Alaosimi**.
+
+This ecosystem affiliation identifies the project's organizational context. It does not replace or override source-code authorship, copyright notices, upstream provenance, or third-party license obligations.
+
+- [Portfolio](https://mghalaosimi-web.vercel.app)
+- [GitHub](https://github.com/mghalaosimi-web)
+- [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
+- [ORCID](https://orcid.org/0009-0000-6007-3170)
+- [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
+- [Instagram](https://www.instagram.com/q_v94/)
+- [TikTok](https://www.tiktok.com/@m.gh.al.2006)
