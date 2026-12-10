@@ -154,3 +154,8 @@ The repository contains a Flutter application, local HTTP server, SQLite data la
 The Git history includes contributions under multiple author identities. The ecosystem attribution identifies the product's organizational context and the developer's role; it does not erase contributor history or establish exclusive ownership of every source file.
 
 No root-level license grant is asserted by this README. Preserve existing copyright notices, dependency licenses, Firebase-related notices, fonts, icons, and other third-party assets. Do not add a new license or remove attribution without documented authorization. Product/brand ownership, contractual development rights, and source-code copyright are separate questions and must be assessed from the relevant agreements and source history.
+
+
+## Technical research
+
+- [Fourteen-axis technical and research study](docs/research/PROJECT_STUDY.md)
