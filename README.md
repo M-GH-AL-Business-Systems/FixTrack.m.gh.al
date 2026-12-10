@@ -10,14 +10,18 @@
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.47-02569B?logo=flutter)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android-informational)
-![Tests](https://img.shields.io/badge/tests-72%20passing-success)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.0.4-blue)
 
 </div>
 
 <p align="center">
   <img src="source/test_visual/shots/dashboard_desktop.png" width="820" alt="Dashboard">
 </p>
+
+
+## Project status and development arrangement
+
+**Status: under active development.** Development and customization are being carried out by Mohammed Ghaleb Alaosimi as a paid development engagement. This describes the development arrangement only; it does not state that copyright in inherited source code, third-party components, or contributor work has transferred to the developer or the organization. See [PROVENANCE.md](PROVENANCE.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md).
 
 ## What is it?
 
@@ -93,7 +97,7 @@ source/                 the FixTrack app (Windows + Android)
   lib/src/features/     screens: tickets, pos, inventory, phones, services, reports, branches…
   firebase/             tracking page + Firestore rules
   installer/            Inno Setup script (Windows installer)
-  test/                 72 server/API tests
+  test/                 server/API unit tests
   test_cloud/           live Firestore tests (branches)
   test_visual/          screenshot tests (images above)
 license-maker/          owner-only tool that signs activation codes (needs the private key, not in this repo)
@@ -125,3 +129,24 @@ Signing keys (`android/key.properties`, keystore, `license-private.key`) are int
 - **التقارير والفروع:** تقارير لصاحب المحل بتتصدر Excel أو PDF، وربط بين الفروع.
 
 كمبيوتر المحل هو السيرفر، والموبايلات بتتصل بيه على نفس الواي فاي، فالبرنامج **شغال من غير إنترنت**.
+## M.GH.AL Technology Ecosystem
+
+Part of the M.GH.AL Technology Ecosystem.
+
+Developed and maintained by Mohammed Ghaleb Alaosimi.
+
+- Portfolio: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- Instagram: https://www.instagram.com/q_v94/
+- TikTok: https://www.tiktok.com/@m.gh.al.2006
+
+FixTrack retains its own product name, logo, interface, and release identity. Ecosystem affiliation does not replace upstream attribution or third-party license obligations.
+
+## Project documentation
+
+- [Source provenance and attribution](PROVENANCE.md)
+- [License status](LICENSE_STATUS.md)
+- [Fourteen-axis technical study](docs/research/PROJECT_STUDY.md)
